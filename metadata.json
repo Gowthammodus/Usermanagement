@@ -1,0 +1,5 @@
+{
+  "name": "User Management Portal",
+  "description": "A web application for capturing user information based on different roles and hierarchies, including End Client, SI Partner, Modus, and Consultancy users. The application provides dedicated forms for each user type to streamline the user creation process.",
+  "requestFramePermissions": []
+}
